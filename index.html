@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e0b">
+  <title>PXL Oracle — One-button mastering by Pixel Records</title>
+  <meta name="description" content="Give Oracle 30 seconds of your mix. Explore the one-button mastering plugin from Pixel Records for Mac, with automatic EQ and stereo-linked limiting.">
+  <meta property="og:title" content="PXL Oracle — One-button mastering">
+  <meta property="og:description" content="Press the red button. Watch Oracle listen, balance the tone and catch the peaks. A mastering plugin from Pixel Records.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Oracle/assets/Listening.png">
+  <meta property="og:image:alt" content="PXL Oracle’s red mastering button surrounded by gold rays">
+  <meta property="og:url" content="https://tomislavrupic.github.io/PXL-Oracle/">
+  <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Oracle/">
+  <link rel="icon" href="assets/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="oracle.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="assets/sun.svg" alt="" width="42" height="42"> Pixel Records</a>
+    <nav aria-label="Main"><a href="#process">How it works</a><a href="#advanced">Advanced</a><a class="more" href="https://tomislavrupic.github.io/same-fear-different-day/">More plugins <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="intro">
+        <p class="eyebrow"><span class="dot"></span>PXL &nbsp;/&nbsp; Mastering plugin</p>
+        <h1 id="name"><span class="sr">PXL </span>Oracle</h1>
+        <p class="line">One button. <em>Thirty seconds.</em></p>
+        <p class="lead">Play a loud section of your mix and press the red button. Oracle balances the tone and catches the peaks while keeping your stereo image intact.</p>
+      </div>
+      <div class="actions">
+        <a id="play" class="primary" href="assets/Oracle-Motion.mp4" aria-controls="preview">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1 15 8 3 15Z"/></svg>
+          <span>Watch Oracle work</span>
+        </a>
+        <div class="formats">Apple Silicon <i></i> AU <i></i> VST3</div>
+      </div>
+      <figure class="stage">
+        <div class="halo" aria-hidden="true"></div>
+        <a id="panel" href="assets/Oracle-Motion.mp4" aria-label="Play the eight-second silent interface preview">
+          <img id="face" src="assets/Listening.png" alt="The PXL Oracle editor with the red dome and amber listening lights" width="800" height="800" fetchpriority="high">
+          <video id="preview" width="768" height="768" muted playsinline preload="none" aria-hidden="true" src="assets/Oracle-Motion.mp4"></video>
+        </a>
+        <figcaption class="sr" aria-live="polite" id="status">Eight-second silent interface preview</figcaption>
+      </figure>
+    </section>
+    <div class="divider wrap" aria-hidden="true"><b>✦</b></div>
+    <section id="process" class="wrap process">
+      <p class="eyebrow">How it works</p>
+      <h2>One pass through your mix.</h2>
+      <div class="steps">
+        <article>
+          <svg class="signal" viewBox="0 0 240 60" aria-hidden="true">
+            <path d="M0 30H240" opacity=".3"/>
+            <g id="wave"></g>
+          </svg>
+          <h3><span>01</span> Listen</h3>
+          <p>Place Oracle last on the master bus. For 30 seconds, it measures peaks, average level and tonal balance. Long silences pause the clock.</p>
+        </article>
+        <article>
+          <svg class="signal" viewBox="0 0 240 60" aria-hidden="true">
+            <path d="M0 17 240 44" opacity=".55" stroke-dasharray="4 5"/>
+            <path d="M0 25Q15 21 24 11T50 15T80 36T110 26T140 23T165 32T198 47T225 40L240 44" opacity=".5"/>
+            <path d="M0 22C26 22 22 10 43 14S75 35 103 29 135 23 161 32 199 43 240 44" stroke-width="2.5"/>
+          </svg>
+          <h3><span>02</span> Balance</h3>
+          <p>Oracle compares eight frequency bands with a pink-noise reference. It makes small EQ adjustments and leaves sparse parts of the spectrum alone.</p>
+        </article>
+        <article>
+          <svg class="signal" viewBox="0 0 240 60" aria-hidden="true">
+            <path d="M0 14H240" stroke-dasharray="4 5" opacity=".6"/>
+            <path d="M0 45Q8 44 14 32T31 42T60 17Q67 12 81 14L94 14C110 14 112 48 129 47S146 27 161 34 179 41 187 26Q192 14 201 14H210C220 14 222 38 240 39" stroke-width="2.5"/>
+          </svg>
+          <h3><span>03</span> Limit</h3>
+          <p>Auto aims for 1–2 dB of gain reduction on the loudest peaks. When the ring fills, the settings lock. Replay the track from the start to hear the result.</p>
+        </article>
+      </div>
+    </section>
+    <section id="advanced" class="wrap advanced">
+      <div>
+        <p class="eyebrow">Advanced mode</p>
+        <h2>Behind the button.</h2>
+        <p>Right-click or hold the dome in the plugin to open the five controls. Double-click any dial to restore its default.</p>
+        <dl>
+          <div><dt>Low cut</dt><dd>Off – 69 Hz</dd></div>
+          <div><dt>High cut</dt><dd>14 – 22 kHz</dd></div>
+          <div><dt>Limiter push</dt><dd>Auto or 0 – 6 dB</dd></div>
+          <div><dt>Ceiling</dt><dd>−6 – 0 dBTP</dd></div>
+          <div><dt>Release</dt><dd>30 – 400 ms</dd></div>
+        </dl>
+      </div>
+      <a class="detail" href="assets/Advanced.png" aria-label="Open full-size Advanced panel"><img src="assets/Advanced.png" alt="Advanced mode with low cut at 25 Hz, high cut at 19 kHz, automatic push, −1 dBTP ceiling and 80 ms release" width="800" height="800" loading="lazy"></a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div><img src="assets/sun.svg" alt="" width="32" height="32">Pixel Records <span>/</span> PXL Oracle 0.1.0</div>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
