@@ -16,6 +16,7 @@ a:focus-visible { outline:3px solid var(--gold); outline-offset:6px }
 a:hover { color:var(--gold) }
 p, h1, h2, h3, figure, dl,dd { margin:0 }
 img,video { max-width:100%; display:block; height:auto }
+main { overflow-x:clip; isolation:isolate }
 .wrap { width:min(86%,1190px); margin-inline:auto }
 .sr,.skip:not(:focus) { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
 .skip:focus { position:absolute; top:10px; left:10px; padding:.7rem; background:black; z-index:5 }
