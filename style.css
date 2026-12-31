@@ -37,9 +37,15 @@ h1 { font-size:clamp(88px,12.5vw,176px); line-height:1; letter-spacing:-.07em; m
 em { color:var(--gold) }
 .lead,.steps p,.advanced p:not(.eyebrow) { color:var(--body); text-wrap:pretty }
 .lead { font-size:clamp(16px,1.3vw,19px); line-height:1.62; max-width:424px; margin-top:21px }
-.actions { grid-area:3/1/4/2; margin-top:32px }
+.actions { grid-area:3/1/4/2; margin-top:30px; display:flex; flex-wrap:wrap; align-items:center; column-gap:clamp(18px,2vw,32px) }
+.preview-link { display:inline-flex; gap:9px; align-items:center; min-height:46px; font-size:15px; font-weight:500 }
+.preview-link svg { fill:var(--gold); width:13px }
+.release,.formats { flex-basis:100% }
+.release { color:var(--body); font-size:13px; margin-top:7px }
+.release a { color:var(--gold); white-space:nowrap }
+.release a:hover { text-decoration:underline }
 .primary { display:inline-flex; justify-content:center; gap:13px; font-size:16px; font-weight:600; border-radius:6px; background:linear-gradient(105deg,#ffdfa4,#e8b168); color:#211104; min-width:232px; padding:15px 26px; transition:box-shadow .25s,transform .25s }
-.primary svg { fill:currentColor }
+.primary svg { flex:none }
 .primary:hover { color:#180e05; transform:translateY(-2px); box-shadow:0 4px 28px #e492332e }
 .formats { gap:12px; color:#b6aa99; font-size:11px; letter-spacing:.115em; margin-top:20px }
 .formats i { width:3px; height:3px; border-radius:50%; background:var(--gold) }
@@ -69,6 +75,11 @@ dd { font:14px var(--mono); color:var(--gold) }
 footer { border-top:1px solid var(--rule); font:12px/1.6 var(--mono); padding:35px 0; color:var(--body) }
 footer div { gap:13px }
 footer span { color:var(--gold) }
+@media (min-width:761px) and (max-width:1050px) {
+  .primary { min-width:0; padding:14px 15px; gap:8px; font-size:14px }
+  .preview-link { font-size:13px; gap:5px }
+  .actions { column-gap:13px }
+}
 @media (max-width:970px) {
   .wrap { width:90% }
   .hero { grid-template-columns:47% 48% }
@@ -88,7 +99,8 @@ footer span { color:var(--gold) }
   .more { display:none }
   .hero { grid-template-columns:100%; grid-template-rows:auto; text-align:center; gap:30px; padding-block:46px 52px }
   .intro,.stage,.actions,.advanced>div,.detail { grid-area:auto }
-  .actions { grid-row:3; margin-top:0 }
+  .actions { grid-row:3; margin-top:0; flex-flow:column nowrap; gap:4px }
+  .release,.formats { flex-basis:auto }
   .stage { grid-row:2; width:min(94%,420px) }
   .line { font-size:clamp(23px,6.5vw,33px) }
   .intro .eyebrow,.formats { justify-content:center }
@@ -99,7 +111,8 @@ footer span { color:var(--gold) }
   .steps { margin-top:42px }
   .signal { height:40px; width:160px; margin-bottom:14px }
   .steps p { max-width:420px }
-  .formats { margin-top:16px }
+  .formats { margin-top:2px; font-size:10px; gap:8px }
+  .release { margin:2px 0 0; font-size:12px }
   .primary { padding:13px 25px }
   .advanced { padding-top:55px }
   h2 { font-size:clamp(41px,9vw,54px) }
